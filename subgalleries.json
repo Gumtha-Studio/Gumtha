@@ -18,8 +18,8 @@
   {
     "id": "x-man",
     "parentId": "marvel",
-    "title": "X-Men",
-    "description": "Team X-Men",
+    "title": "X-Man",
+    "description": "Team X-Man",
     "coverSvgType": "sanctuary",
     "customCoverUrl": "./images/cover-x-man-1795921231795.jpg"
   },
@@ -57,9 +57,9 @@
   },
   {
     "id": "talokans",
-    "parentId": null,
+    "parentId": "marvel",
     "title": "Talokans",
-    "description": "",
+    "description": "Team Talokans",
     "coverSvgType": "sanctuary",
     "customCoverUrl": "./images/cover-talokans-1795942082986.jpg"
   },
