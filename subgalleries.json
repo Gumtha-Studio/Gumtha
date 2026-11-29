@@ -62,5 +62,13 @@
     "description": "",
     "coverSvgType": "sanctuary",
     "customCoverUrl": "./images/cover-talokans-1795942082986.jpg"
+  },
+  {
+    "id": "the-new-avengers",
+    "parentId": null,
+    "title": "The New Avengers",
+    "description": "",
+    "coverSvgType": "sanctuary",
+    "customCoverUrl": "./images/cover-the-new-avengers-1795942149134.jpg"
   }
 ]
