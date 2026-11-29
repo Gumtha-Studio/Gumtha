@@ -46,5 +46,13 @@
     "description": "Posters of the young avengers is available here",
     "coverSvgType": "sanctuary",
     "customCoverUrl": "./images/cover-young-avengers-1795941811427.jpg"
+  },
+  {
+    "id": "wakandans",
+    "parentId": "marvel",
+    "title": "Wakandans",
+    "description": "",
+    "coverSvgType": "sanctuary",
+    "customCoverUrl": "./images/cover-wakandans-1795942020713.jpg"
   }
 ]
