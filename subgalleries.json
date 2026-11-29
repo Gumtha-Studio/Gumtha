@@ -18,8 +18,8 @@
   {
     "id": "x-man",
     "parentId": "marvel",
-    "title": "X-Man",
-    "description": "Team X-Man",
+    "title": "X-Men",
+    "description": "Team X-Men",
     "coverSvgType": "sanctuary",
     "customCoverUrl": "./images/cover-x-man-1795921231795.jpg"
   },
