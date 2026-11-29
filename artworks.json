@@ -1,5 +1,15 @@
 [
   {
+    "id": 1795941460712,
+    "subGallery": "avengers",
+    "title": "Valkyrie (Regina Cassandra)",
+    "category": "Character Design",
+    "tools": "Procreate • Digital Paint",
+    "notes": "Digital illustration added to Gumtha Studios.",
+    "customImageUrl": "./images/1795941460712-valkyrie-regina-cassandra.jpg",
+    "svgType": null
+  },
+  {
     "id": 1795688594846,
     "subGallery": "dr-doom",
     "title": "Ultron",
@@ -287,6 +297,16 @@
     "tools": "Procreate • Digital Art",
     "notes": "Digital illustration added to Gumtha Studios.",
     "customImageUrl": "./images/1795681304057-beast-pragya-jaishwal.jpg",
+    "svgType": null
+  },
+  {
+    "id": 1795679931325,
+    "subGallery": "avengers",
+    "title": "Yellena Bellova (Wamiqa Gabbi)",
+    "category": "Character Design",
+    "tools": "Procreate • Digital Art",
+    "notes": "Digital illustration added to Gumtha Studios.",
+    "customImageUrl": "./images/1795679931325-yellena-bellova-wamiqa-gabbi.jpg",
     "svgType": null
   },
   {
