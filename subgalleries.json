@@ -54,5 +54,13 @@
     "description": "",
     "coverSvgType": "sanctuary",
     "customCoverUrl": "./images/cover-wakandans-1795942020713.jpg"
+  },
+  {
+    "id": "talokans",
+    "parentId": null,
+    "title": "Talokans",
+    "description": "",
+    "coverSvgType": "sanctuary",
+    "customCoverUrl": "./images/cover-talokans-1795942082986.jpg"
   }
 ]
