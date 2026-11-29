@@ -73,9 +73,9 @@
   },
   {
     "id": "gaurdians-of-the-galaxy",
-    "parentId": null,
+    "parentId": "marvel",
     "title": "Gaurdians of the galaxy",
-    "description": "",
+    "description": "Team Gaurdians",
     "coverSvgType": "sanctuary",
     "customCoverUrl": "./images/cover-gaurdians-of-the-galaxy-1795942215645.jpg"
   }
