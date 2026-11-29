@@ -70,5 +70,13 @@
     "description": "",
     "coverSvgType": "sanctuary",
     "customCoverUrl": "./images/cover-the-new-avengers-1795942149134.jpg"
+  },
+  {
+    "id": "gaurdians-of-the-galaxy",
+    "parentId": null,
+    "title": "Gaurdians of the galaxy",
+    "description": "",
+    "coverSvgType": "sanctuary",
+    "customCoverUrl": "./images/cover-gaurdians-of-the-galaxy-1795942215645.jpg"
   }
 ]
