@@ -38,5 +38,13 @@
     "description": "Army of Dr Doom",
     "coverSvgType": "sanctuary",
     "customCoverUrl": "./images/cover-dr-doom-1795921362838.jpg"
+  },
+  {
+    "id": "young-avengers",
+    "parentId": "marvel",
+    "title": "Young Avengers",
+    "description": "Posters of the young avengers is available here",
+    "coverSvgType": "sanctuary",
+    "customCoverUrl": "./images/cover-young-avengers-1795941811427.jpg"
   }
 ]
