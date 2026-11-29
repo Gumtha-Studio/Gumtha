@@ -65,9 +65,9 @@
   },
   {
     "id": "the-new-avengers",
-    "parentId": null,
+    "parentId": "marvel",
     "title": "The New Avengers",
-    "description": "",
+    "description": "Team New Avengers",
     "coverSvgType": "sanctuary",
     "customCoverUrl": "./images/cover-the-new-avengers-1795942149134.jpg"
   },
